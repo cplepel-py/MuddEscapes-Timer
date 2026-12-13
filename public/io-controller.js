@@ -1,5 +1,5 @@
 // All times given in milliseconds
-const INTRO_TIME = 29 * 1000;  // Duration of intro speech
+const INTRO_TIME = 0 * 1000;  // Duration of intro speech
 const ROOM_TIME = 45 * 60 * 1000;  // Time to complete the room
 
 async function reset() {

@@ -1,10 +1,10 @@
 const socket = io();
 
 // All times given in milliseconds
-const INTRO_TIME = 29 * 1000;  // Duration of intro speech
+const INTRO_TIME = 0 * 1000;  // Duration of intro speech
 const ROOM_TIME = 45 * 60 * 1000;  // Time to complete the room
-const LOSE_TIME = 17 * 1000;  // Lose speech duration
-const WIN_TIME = 18 * 1000;  // Win speech duration
+const LOSE_TIME = 0 * 1000;  // Lose speech duration
+const WIN_TIME = 0 * 1000;  // Win speech duration
 const TICK_PERIOD = 100;  // Time between updates to timer text
 
 function formatTime(ms) {
