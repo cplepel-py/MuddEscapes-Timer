@@ -79,3 +79,10 @@ body {
   font-size: 1em;
   width: Calc(25% - 1em);
 }
+
+#video {
+  height: 100vh;
+  width: 100vw;
+  background-color: black;
+  object-fit: contain;
+}

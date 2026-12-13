@@ -18,8 +18,8 @@ const timer_video = "bg_video.mp4";
 const intro_video = timer_video;
 const win_video = timer_video;
 const lose_video = timer_video;
-const win_credit_video = "creditsfa25.mp4";
-const lose_credit_video = win_credit_video;
+const win_credit_video = "win_credits.mp4";
+const lose_credit_video = "lose_credits.mp4";
 
 const intro_audio = "introtwist.mp3";
 const timer_audio = "bg.mp3";
