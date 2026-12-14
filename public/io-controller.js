@@ -45,12 +45,10 @@ socket.on("paused", time => {
     console.log("paused", time);
     document.getElementById("play-pause").innerHTML = "Resume";
     document.getElementById("play-pause").onclick = resume;
-    if (time == null) {
-        console.log("time == null", time == null);
+    if (!time) {
         document.getElementById("start-reset").innerHTML = "Start";
         document.getElementById("start-reset").onclick = start;
     } else {
-        console.log("time == null", time == null);
         document.getElementById("start-reset").innerHTML = "Reset";
         document.getElementById("start-reset").onclick = reset;
     }
