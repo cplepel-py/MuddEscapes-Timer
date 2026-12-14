@@ -4,7 +4,7 @@ const socket = io();
 const INTRO_TIME = 0 * 1000;  // Duration of intro speech
 const ROOM_TIME = 45 * 60 * 1000;  // Time to complete the room
 const LOSE_TIME = 0 * 1000;  // Lose speech duration
-const WIN_TIME = 0 * 1000;  // Win speech duration
+const WIN_TIME = 5 * 1000;  // Win speech duration
 const TICK_PERIOD = 100;  // Time between updates to timer text
 
 function formatTime(ms) {
@@ -29,8 +29,8 @@ const win_credit_audio = "win.mp3";
 const lose_credit_audio = "lose.mp3";
 
 const intro_volume = 1;
-const timer_volume = 0.15;
-const win_volume = 0.5;
+const timer_volume = 0.25;
+const win_volume = 1;
 const lose_volume = 0.5;
 const win_credit_volume = 0.1;
 const lose_credit_volume = 0.2;
